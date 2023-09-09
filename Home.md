@@ -30,6 +30,8 @@ Configuring Jottem consists of choosing a location for a "root directory" for yo
 
 These can be overridden using the `$JOTTEM_ROOT` and `$JOTTEM_DB_PATH` environment variables, respectively. Jottem does not use a configuration file at this time. If you prefer to use locations other than the default, the recommended solution is to export these variables from your shell config.
 
+Jottem uses the `$EDITOR` environment variable to open notes. Ensure it is set accordingly.
+
 ## Usage
 
 Below are links to wiki pages where each subcommand is broken down with its relevant options.
