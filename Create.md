@@ -1,5 +1,3 @@
-# Create
-
 Creates a new note and opens it immediately for editing.
 
 ### Signature
