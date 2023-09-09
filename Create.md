@@ -1,6 +1,6 @@
 Use the `create` subcommand to create a new note.
 
-### Signature
+## Signature
 
 ```
 jottem create [OPTIONS] <PATH>
