@@ -1,6 +1,6 @@
 # Understanding The `<PATH>` Argument
 
-A common theme throughout Jottem's interface is the `<PATH>` argument. Despite the name, it doesn't have to be a file path. Think of it as a flexible specifier for a note. It can be just the title of a note, or a relative path<sup>[1](#relative)</sup> to a note. You can even give just the title and still match on a note that's inside a subdirectory.
+A common theme throughout Jottem's interface is the `<PATH>` argument. Despite the name, it doesn't have to be a file path. Think of it as a flexible specifier for a note. It can be just the name of a note, or a relative path<sup>[1](#relative)</sup> to a note. You can even give just the name and still match on a note that's inside a subdirectory.
 
 <br />
 
