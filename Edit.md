@@ -1,6 +1,6 @@
 Use the `edit` subcommand to edit existing notes.
 
-### Signature
+## Signature
 
 ```
 jottem edit <PATH>
