@@ -12,18 +12,33 @@ jottem tag <COMMAND>
 
 ### Add
 
-Adds a tag to an existing note.
+Adds tags to an existing note.
 
 ```
 jottem tag add <PATH> [TAGS]...
 ```
 
-See [[Paths]] for an explanation of how Jottem handles the <PATH> argument.
+<br />
 
-`TAGS` is a comma-separated list of tags to be added.
+### Remove
+
+Removes tags from an existing note.
+
+```
+jottem tag remove <PATH> [TAGS]...
+```
 
 <br />
 
-## Options
+## Arguments
 
-When creating a note, you can use `-t/--tags` to specify a comma-separated list of tags to be added to the note's metadata, such as `jottem c some_note -t sometag,anothertag`.
+See [[Paths]] for an explanation of how Jottem handles the <PATH> argument.
+
+`TAGS` is a comma-separated list of tags such as `some_tag,another_tag,the_third_tag`.
+
+<br />
+
+## Notes
+
+- Tags are implemented internally as a `HashSet`, meaning adding the same tag multiple times will have no effect as sets are automatically deduplicated.
+- Attempting to remove a tag that doesn't exist on a note will simply do nothing, quietly.
