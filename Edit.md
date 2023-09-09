@@ -1,4 +1,4 @@
-Opens an existing note for editing.
+Use the `edit` subcommand to edit existing notes.
 
 ### Signature
 
@@ -6,11 +6,15 @@ Opens an existing note for editing.
 jottem edit <PATH>
 ```
 
-### Arguments
+<br />
 
-See [[Paths]] for information on how Jottem handles input paths.
+## Arguments
 
-### Conflict Resolution
+See [[Paths]] for an explanation of how Jottem handles the `<PATH>` argument.
+
+<br />
+
+## Conflict Resolution
 
 If Jottem can't find a note that matches the given path, it will prompt you to create a new one.
 
