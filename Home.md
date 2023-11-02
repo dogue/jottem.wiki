@@ -48,3 +48,57 @@ Deleting notes works as you might expect. There is no trash or undo, so use care
 # delete a note called "foo"
 jottem delete foo
 ```
+
+### Finding notes
+
+Searching for notes can be done either by relative path/title, or by tags. You can also simply list all notes.
+
+```
+# find a note by its title
+jottem find -p foo
+
+# find a note by its relative path
+jottem find -p bar/baz
+
+# find all notes that have the "foo" tag
+jottem find -t foo
+
+# list all notes
+jottem find -a
+```
+
+### Managing tags
+
+Tags can be added to a new note during creation, or modified after creation.
+
+```
+# setting tags when creating a note
+jottem create foo --tags bar,baz
+
+# adding tags to an existing note
+jottem tag add foo bar,baz
+
+# removing tags from a note
+jottem tag remove foo bar,baz
+```
+
+### Moving and renaming notes
+
+Notes can be moved or renamed using the `move` subcommand. 
+
+```
+# move a note to a different subdir
+jottem move foo/bar baz/bar
+
+# rename a note in place without moving
+jottem move --rename foo/bar baz
+```
+
+### Exporting the index
+
+The index database can be exported as JSON data. This currently doesn't have a use other than as a past debugging tool, but I believe in not holding data hostage, so I left it in. It may come into play as part of a backup system in the future.
+
+```
+# export the index and pretty print it with jq
+jottem export | jq .
+```
