@@ -40,7 +40,7 @@ jottem edit
 
 ### Deleting notes
 
-Deleting notes works as you might expect. There is no trash or undo, so use care. Deletion uses the same [disambiguation](#smart matching) behavior as editing, except it won't prompt you to create a note if you attempt to delete one that does not exist.
+Deleting notes works as you might expect. There is no trash or undo, so use care. Deletion uses the same [disambiguation](#smart-matching) behavior as editing, except it won't prompt you to create a note if you attempt to delete one that does not exist.
 
 ```
 # delete a note called "foo"
