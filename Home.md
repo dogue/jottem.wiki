@@ -12,6 +12,8 @@ When creating a new note, `PATH` is treated as a relative path, meaning that `cr
 
 With subcommands that act on existing notes, `PATH` can be a title or a relative path and Jottem will match it to existing notes correctly. This means that if you wish to edit a note stored at `foo/bar`, you need only type `edit bar` and Jottem will open the correct note.
 
+#### Disambiguation
+
 Jottem does not enforce that notes have unique titles (aside from the filesystem limitation that you can't have two files with the same name in the same place). This means that you could have multiple notes with identical titles such as `foo/bar` and `baz/bar`. In this case, if you were to run `edit bar`, Jottem will prompt you to select one of the matches interactively. This behavior is present for all commands that take a single existing note as an argument.
 
 ## Usage
@@ -40,7 +42,7 @@ jottem edit
 
 ### Deleting notes
 
-Deleting notes works as you might expect. There is no trash or undo, so use care. Deletion uses the same [disambiguation](#smart-matching) behavior as editing, except it won't prompt you to create a note if you attempt to delete one that does not exist.
+Deleting notes works as you might expect. There is no trash or undo, so use care.
 
 ```
 # delete a note called "foo"
