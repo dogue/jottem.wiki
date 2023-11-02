@@ -6,7 +6,7 @@ Jottem defaults to opening notes with `vi` due it being available on almost ever
 
 ## Smart Matching
 
-In the sections below you will see that most of Jottem's subcommands take an argument called `PATH`. In this context a "path" can be a relative path to a note, such as `foo/bar`, or it can be simply a title for a note such as `baz`.
+In the sections below you will see that most of Jottem's subcommands take an argument that is sometimes referred to as a path. In this context a "path" can be a relative path to a note, such as `foo/bar`, or it can be simply a title for a note such as `baz`.
 
 When creating a new note, `PATH` is treated as a relative path, meaning that `create foo` will create a note titled `foo` in the root notes folder, whereas `create foo/bar` will create a folder called `foo` and then create a note called `bar` inside of it.
 
